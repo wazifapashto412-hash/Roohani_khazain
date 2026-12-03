@@ -19,7 +19,7 @@ class Entry {
         recommendedTime = j['recommendedTime'] ?? '', virtue = j['virtue'] ?? '',
         verificationStatus = j['verificationStatus'], licensing = j['licensing'];
 
-  String get reference => '$sourceBook - $sourceChapter - $sourceNumber';
+  String get reference => [sourceBook, sourceChapter, sourceNumber].where((p) => p.isNotEmpty).join(' - ');
 }
 
 /// Strip Arabic diacritics/tatweel and unify letter forms so searches match.
