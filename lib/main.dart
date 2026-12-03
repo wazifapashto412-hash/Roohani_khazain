@@ -22,7 +22,7 @@ class App extends StatelessWidget {
   ThemeData _theme(Brightness b) {
     final scheme = ColorScheme.fromSeed(seedColor: emerald, secondary: gold, brightness: b);
     return ThemeData(
-      colorScheme: scheme, useMaterial3: true,
+      colorScheme: scheme, useMaterial3: true, fontFamily: 'NotoNastaliqUrdu',
       scaffoldBackgroundColor: b == Brightness.light ? cream : const Color(0xFF0E1A14),
       appBarTheme: AppBarTheme(backgroundColor: emerald, foregroundColor: Colors.white),
     );

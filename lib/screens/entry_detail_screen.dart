@@ -39,7 +39,7 @@ class _EntryDetailScreenState extends State<EntryDetailScreen> {
       ]),
       body: ListView(padding: const EdgeInsets.all(16), children: [
         Text(e.arabic, textAlign: TextAlign.center, textDirection: TextDirection.rtl,
-            style: TextStyle(fontSize: 28 * f, height: 2.0)),
+            style: TextStyle(fontFamily: 'Amiri', fontSize: 28 * f, height: 2.2)),
         sec('اردو ترجمہ', e.urdu),
         sec('تلفظ', e.pronunciation),
         sec('وضاحت', e.explanation),
