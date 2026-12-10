@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'app_state.dart';
 import 'repository.dart';
-import 'screens/home_screen.dart';
+import 'screens/splash_screen.dart';
 
 const emerald = Color(0xFF0B5D3B);
 const gold = Color(0xFFC9A227);
@@ -22,9 +22,11 @@ class App extends StatelessWidget {
   ThemeData _theme(Brightness b) {
     final scheme = ColorScheme.fromSeed(seedColor: emerald, secondary: gold, brightness: b);
     return ThemeData(
-      colorScheme: scheme, useMaterial3: true, fontFamily: 'NotoNastaliqUrdu',
+      colorScheme: scheme,
+      useMaterial3: true,
+      fontFamily: 'NotoNastaliqUrdu',
       scaffoldBackgroundColor: b == Brightness.light ? cream : const Color(0xFF0E1A14),
-      appBarTheme: AppBarTheme(backgroundColor: emerald, foregroundColor: Colors.white),
+      appBarTheme: const AppBarTheme(backgroundColor: emerald, foregroundColor: Colors.white),
     );
   }
 
@@ -44,7 +46,7 @@ class App extends StatelessWidget {
           theme: _theme(Brightness.light),
           darkTheme: _theme(Brightness.dark),
           themeMode: state.dark ? ThemeMode.dark : ThemeMode.light,
-          home: Directionality(textDirection: TextDirection.rtl, child: HomeScreen(state)),
+          home: Directionality(textDirection: TextDirection.rtl, child: SplashScreen(state)),
         ),
       );
 }

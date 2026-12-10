@@ -2,76 +2,187 @@
  {
   "id": 1,
   "ur": "قرآنی دعائیں",
-  "en": "Quranic Supplications"
+  "en": "Quranic Supplications",
+  "parent": null
  },
  {
   "id": 2,
   "ur": "مسنون دعائیں",
-  "en": "Masnoon Supplications"
+  "en": "Masnoon Supplications",
+  "parent": null
  },
  {
   "id": 31,
   "ur": "صبح کے اذکار",
-  "en": "Morning Adhkar"
+  "en": "Morning Adhkar",
+  "parent": null
  },
  {
   "id": 32,
   "ur": "شام کے اذکار",
-  "en": "Evening Adhkar"
+  "en": "Evening Adhkar",
+  "parent": null
  },
  {
   "id": 4,
   "ur": "درود شریف",
-  "en": "Durood Sharif"
+  "en": "Durood Sharif",
+  "parent": null
+ },
+ {
+  "id": 16,
+  "ur": "تسبیحات و اذکار",
+  "en": "Tasbeehat",
+  "parent": null
+ },
+ {
+  "id": 100,
+  "ur": "وظائف",
+  "en": "Wazifa Library",
+  "parent": null
  },
  {
   "id": 5,
   "ur": "استغفار و توبہ",
-  "en": "Istighfar & Repentance"
+  "en": "Istighfar",
+  "parent": null
  },
  {
   "id": 6,
   "ur": "اسمائے حسنیٰ",
-  "en": "Asma ul Husna"
- },
- {
-  "id": 7,
-  "ur": "رزق اور مالی معاملات",
-  "en": "Provision & Finance"
- },
- {
-  "id": 8,
-  "ur": "بیماری اور شفا",
-  "en": "Illness & Healing"
- },
- {
-  "id": 9,
-  "ur": "خاندان اور گھریلو زندگی",
-  "en": "Family Life"
+  "en": "Asma ul Husna",
+  "parent": null
  },
  {
   "id": 10,
   "ur": "حفاظت کی دعائیں",
-  "en": "Protection"
+  "en": "Protection",
+  "parent": null
  },
  {
   "id": 11,
   "ur": "نماز کے اذکار",
-  "en": "Salah Adhkar"
+  "en": "Salah Adhkar",
+  "parent": null
  },
  {
   "id": 12,
   "ur": "حج، عمرہ اور سفر",
-  "en": "Hajj, Umrah & Travel"
+  "en": "Hajj and Travel",
+  "parent": null
  },
  {
   "id": 13,
   "ur": "روزمرہ اسلامی آداب",
-  "en": "Everyday Manners"
+  "en": "Manners",
+  "parent": null
  },
  {
   "id": 14,
   "ur": "مزید دعائیں",
-  "en": "Additional Supplications"
+  "en": "Additional",
+  "parent": null
+ },
+ {
+  "id": 7,
+  "ur": "رزق و مالی برکت",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 102,
+  "ur": "قرض سے نجات",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 103,
+  "ur": "تجارت و کاروبار",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 104,
+  "ur": "مشکلات و پریشانیاں",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 105,
+  "ur": "جائز حاجات",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 106,
+  "ur": "نکاح و ازدواجی زندگی",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 107,
+  "ur": "گھر اور خاندان",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 108,
+  "ur": "اولاد اور ان کی تربیت",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 109,
+  "ur": "نظرِ بد سے حفاظت",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 110,
+  "ur": "شر اور نقصان سے حفاظت",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 111,
+  "ur": "غم و فکر",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 112,
+  "ur": "صحت و شفا",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 113,
+  "ur": "مغفرت و توبہ",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 114,
+  "ur": "قلبی سکون اور ایمان",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 115,
+  "ur": "تعلیم میں کامیابی",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 116,
+  "ur": "دشمن اور ظلم سے حفاظت",
+  "en": "",
+  "parent": 100
+ },
+ {
+  "id": 117,
+  "ur": "گھر اور وقت میں برکت",
+  "en": "",
+  "parent": 100
  }
 ]
